@@ -38,8 +38,6 @@ Mean episode reward: 554.12
 Episode lengths: [1000, 1000, 1000, 1000, 1000]
 Reached 1000 steps: 5/5
 
-"The humanoid always stays upright and doesnt fall, goes relatively fast with small steps but the hands are akward still and behind the torso and slightly leanign behind the body as well."
-
 REQUIRED RESPONSE
 Return ONE Python code block containing the COMPLETE runnable evaluation
 script, suitable for saving as sellma_edited.py beside the original sellma.py.
